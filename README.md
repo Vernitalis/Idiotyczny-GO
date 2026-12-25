@@ -1,0 +1,1 @@
+# Idiotyczny-GO
